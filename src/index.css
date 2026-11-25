@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+/* ---------------------------------------------------------------
+   PPS Vietnam IELTS — Design tokens
+   Colors are approximations of the brand reference screenshots;
+   replace with brand asset values once Product Owner confirms. (NEED OWNER CONFIRMATION)
+----------------------------------------------------------------*/
+@theme {
+  --color-pps-red: #c8102e;
+  --color-pps-red-dark: #9c0c24;
+  --color-pps-orange: #f7941d;
+  --color-pps-yellow: #ffc20e;
+  --color-ink: #1a1a2e;
+  --color-navy: #0f1b3d;
+  --color-surface: #fff7ec;
+  --color-surface-alt: #fff3e0;
+  --color-cream: #fffaf2;
+
+  --font-sans: 'Be Vietnam Pro', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  --radius-card: 16px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 10px 30px -10px rgba(15, 27, 61, 0.25);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-cream);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-pps-yellow);
+  outline-offset: 2px;
+}
