@@ -14,7 +14,7 @@ export function StudentResultsSection() {
   return (
     <section id="results" className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-3xl px-4 text-center sm:px-6">
-        <h2 className="text-2xl font-extrabold text-navy sm:text-3xl">Kết quả học viên</h2>
+        <h2 className="font-heading text-2xl text-navy sm:text-3xl">Kết quả học viên</h2>
         <p className="mt-2 text-sm font-semibold text-pps-orange">
           NEED OWNER CONFIRMATION — nội dung dưới đây là placeholder, chờ dữ liệu đã được xác
           minh và có sự cho phép của học viên.

@@ -17,6 +17,10 @@
   --color-cream: #fffaf2;
 
   --font-sans: 'Be Vietnam Pro', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Sriracha', 'Be Vietnam Pro', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mulish: 'Mulish', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-handwriting: 'Patrick Hand', 'Segoe Print', cursive, sans-serif;
+  --font-pinyon: 'Pinyon Script', cursive, sans-serif;
 
   --radius-card: 16px;
   --radius-pill: 999px;
@@ -52,4 +56,81 @@ body {
 :focus-visible {
   outline: 3px solid var(--color-pps-yellow);
   outline-offset: 2px;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive, sans-serif;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 40s linear infinite;
+  will-change: transform;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-150%) skewX(-20deg);
+  }
+  30%, 100% {
+    transform: translateX(250%) skewX(-20deg);
+  }
+}
+
+@keyframes cta-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 194, 14, 0.7), 0 12px 28px rgba(255, 194, 14, 0.45);
+  }
+  50% {
+    transform: scale(1.035);
+    box-shadow: 0 0 0 12px rgba(255, 194, 14, 0), 0 16px 36px rgba(255, 194, 14, 0.6);
+  }
+}
+
+@keyframes nudge-arrow {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-cta-pulse {
+  animation: cta-pulse 2.2s ease-in-out infinite;
+}
+
+.animate-nudge-arrow {
+  animation: nudge-arrow 1.4s ease-in-out infinite;
 }

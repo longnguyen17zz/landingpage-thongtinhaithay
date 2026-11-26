@@ -5,7 +5,7 @@ export function LearningPathSection() {
   return (
     <section id="learning-path" className="bg-surface-alt py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="text-center text-2xl font-extrabold text-navy sm:text-3xl">
+        <h2 className="font-heading text-center text-2xl text-navy sm:text-3xl">
           {learningPath.headline}
         </h2>
 

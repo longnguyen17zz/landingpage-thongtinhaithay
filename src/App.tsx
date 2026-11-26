@@ -1,5 +1,7 @@
 import { SiteHeader } from './components/SiteHeader';
 import { HeroSection } from './components/HeroSection';
+import { ValuePropSection } from './components/ValuePropSection';
+import { QuickCtaBar } from './components/QuickCtaBar';
 import { TeacherOverviewSection } from './components/TeacherOverviewSection';
 import { TeacherDeepDiveSection } from './components/TeacherDeepDiveSection';
 import { LearningPathSection } from './components/LearningPathSection';
@@ -15,6 +17,8 @@ function App() {
       <SiteHeader />
       <main>
         <HeroSection />
+        <ValuePropSection />
+        <QuickCtaBar />
         <TeacherOverviewSection />
         <TeacherDeepDiveSection
           anchor={teacherDeepDive.phuc.anchor}

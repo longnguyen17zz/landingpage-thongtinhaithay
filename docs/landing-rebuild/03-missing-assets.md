@@ -1,12 +1,13 @@
 # 03 — Missing / pending assets
 
 - [ ] PPS Vietnam IELTS logo (SVG preferred) — currently a text+circle "P" mark in `SiteHeader`, not a real logo.
-- [ ] High-resolution portrait of Thầy Phúc — currently `src/assets/images/phuc_placeholder.png`, a **low-resolution crop taken from the Product Owner's concept screenshot** (used only because the brief forbids AI-generated portraits; this is a real photo of the real teacher, but compressed and small — not an acceptable final asset).
-- [ ] High-resolution portrait of Thầy Riley — same situation, `riley_placeholder.png`.
+- [x] High-resolution portrait of Thầy Phúc — **supplied** by Product Owner, 1200×1200 transparent cutout, `src/assets/images/phuc.webp`. In use across hero, overview and video poster.
+- [x] High-resolution portrait of Thầy Riley — **supplied**, `src/assets/images/riley.webp`.
+- Derived assets `phuc_bust.webp` / `riley_bust.webp` (760×760 head-and-shoulders square crop, scripted with Pillow from the supplied photos) are used for the circular avatar treatment in the hero and overview sections, matching the reference design's bust-style portraits. The full-figure photos remain for the video posters.
 - [ ] Optional joint photo of both teachers — not supplied, not used.
 - [ ] Video URL/file for Thầy Phúc's method video — not supplied. `teacherDeepDive.phuc.video.url` is `null`; UI shows a clear "video pending" state.
 - [ ] Video URL/file for Thầy Riley's IELTS Speaking video — not supplied, same handling.
-- [ ] Video thumbnails/posters — reusing the same low-res portrait crops as temporary posters.
+- [ ] Dedicated video thumbnails/posters — currently reusing the supplied portrait photos as temporary posters (acceptable quality-wise now that they're high-res, but ideally a presentation-style still per video).
 - [ ] Approved student result data (band scores, verified) — not supplied; placeholder card labeled as pending in-UI.
 - [ ] Testimonial text + permission — not supplied.
 - [ ] Student image permissions — not applicable yet (no student images used).

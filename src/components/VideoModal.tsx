@@ -58,9 +58,23 @@ export function VideoModal({ open, title, url, onClose }: VideoModalProps) {
               allowFullScreen
             />
           ) : (
-            <div className="flex h-full w-full flex-col items-center justify-center gap-2 p-6 text-center text-white/80">
-              <p className="font-bold">Video đang chờ Product Owner cung cấp</p>
-              <p className="text-sm">NEED OWNER CONFIRMATION — link/file video thật.</p>
+            <div className="flex h-full w-full flex-col items-center justify-center gap-4 p-8 text-center text-white font-mulish">
+              <div className="h-16 w-16 rounded-full bg-white/10 flex items-center justify-center text-2xl text-[#ffc20e]">
+                🎬
+              </div>
+              <div>
+                <p className="text-xl font-black text-white">{title}</p>
+                <p className="mt-2 text-sm text-slate-300 max-w-md mx-auto">
+                  Video chi tiết đang được đội ngũ cập nhật. Bạn có thể đăng ký tư vấn để được trao đổi trực tiếp phương pháp học cùng hai thầy!
+                </p>
+              </div>
+              <a
+                href="#consultation"
+                onClick={onClose}
+                className="mt-2 inline-flex items-center gap-2 rounded-full bg-[#ffc20e] px-7 py-3 text-sm font-black text-[#1a1a2e] hover:brightness-105 transition"
+              >
+                Đăng ký tư vấn ngay →
+              </a>
             </div>
           )}
         </div>

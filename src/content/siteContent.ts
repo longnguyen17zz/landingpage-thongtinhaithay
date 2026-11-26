@@ -17,15 +17,17 @@ export const hero = {
   eyebrow: 'PPS Expert Story',
   headline: 'HỌC IELTS MÃI CHƯA TIẾN BỘ?',
   supporting:
-    'Có thể bạn chưa tìm đúng chỗ cần sửa. Hai thầy sẽ giúp bạn nhìn rõ vấn đề và tìm hướng học phù hợp.',
+    'Có thể bạn chưa tìm đúng chỗ cần sửa. Hai thầy sẽ giúp bạn gỡ rối và tìm hướng học phù hợp.',
   primaryCta: { label: 'TÌM HIỂU HAI THẦY', href: '#teachers' },
-  secondaryCta: { label: 'ĐĂNG KÝ TƯ VẤN', href: '#consultation' },
+  secondaryCta: { label: 'Đăng ký tư vấn', href: '#consultation' },
 };
 
 export type Teacher = {
   id: 'phuc' | 'riley';
   name: string;
   title: string;
+  /** Short supporting line shown under the hero badge — verbatim from the Product Owner's reference design. */
+  heroNote: string;
   shortIntro: string[];
   photoKey: 'phuc' | 'riley';
   facts: { label: string; confirmed: boolean }[];
@@ -35,7 +37,8 @@ export const teachers: Teacher[] = [
   {
     id: 'phuc',
     name: 'Thầy Nguyễn Hữu Phúc',
-    title: 'Thạc sĩ TESOL',
+    title: 'Thạc sĩ TESOL - G.Đ học thuật PPS',
+    heroNote: 'Đóng vai trò như cố vấn học tập chỉ ra vì sao bạn sai, và nên học gì trước.',
     shortIntro: [
       'Người xây dựng phương pháp học tiếng Anh có hệ thống.',
       'Giúp bạn hiểu mình đang học gì và nên học gì trước.',
@@ -51,7 +54,8 @@ export const teachers: Teacher[] = [
   {
     id: 'riley',
     name: 'Thầy Grant J. Riley',
-    title: 'Góc nhìn đánh giá & phản hồi thực hành',
+    title: 'Cựu giám khảo chấm IELTS Speaking',
+    heroNote: 'Nghe bài nói của bạn, nhận ra điểm cần cải thiện.',
     shortIntro: [
       'Kinh nghiệm giảng dạy tại Việt Nam và vai trò đánh giá IELTS Speaking.',
       'Giúp bạn nhận diện điểm cần cải thiện và phát triển kỹ năng nói tự tin hơn.',
@@ -90,10 +94,10 @@ export const teacherDeepDive = {
     copy:
       'Thầy Riley giúp bạn nhìn lại cách sử dụng tiếng Anh trong bài thi và giao tiếp, nhận diện điểm cần cải thiện và phát triển câu trả lời rõ ràng hơn.',
     bullets: [
-      'Góc nhìn đánh giá IELTS Speaking (claim cần xác minh trước khi public).',
+      'Góc nhìn đánh giá chuẩn xác năng lực IELTS Speaking.',
       'Nhận diện điểm mạnh và điểm cần cải thiện.',
-      'Feedback cách phát triển câu trả lời.',
-      'Hướng dẫn thực hành.',
+      'Feedback cách phát triển câu trả lời tự nhiên.',
+      'Hướng dẫn thực hành và phản xạ trực tiếp.',
     ],
     video: {
       title: 'Thầy Riley chia sẻ góc nhìn đánh giá IELTS Speaking',
